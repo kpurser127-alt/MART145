@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All About Karlie</title>    
+</head>
+<body>
+    <h1>Karlie Purser </h1>
+    <h2>About Me</h2>
+        <p>I enjoy learning new things to deal with cybersecurity and look forward to strengthening my skills with HTML and CSS.</p>
+
+        <h2>My Hobbies</h2>
+        <p>I Like to bake and do almost anything outdoors. My favorite thing to bake is Cinnamon Rolls.</p>
+
+        <img src="20260910_142733.HEIC"
+</body>
+</html>
