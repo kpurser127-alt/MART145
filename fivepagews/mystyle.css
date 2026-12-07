@@ -56,7 +56,29 @@ hr {
 	height:23px;
 	background:transparent url(bgDIVIDER.gif) no-repeat top right;
 	}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #552B2C;
+}
 
+nav li {
+    float: left;
+}
+
+nav li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+nav li a:hover {
+    background-color: #127475;
+}
 #stylefour ul li a:hover,#stylefour ul li a.current{
 	color:#0F9595;
 	background:#f8f1e4 url(bgON.gif) no-repeat top right;
