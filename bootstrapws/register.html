@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Registration - Still in Bloom</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+
+    <div class="jumbotron text-center">
+        <h1>Still in Bloom</h1>
+        <p>Flower Preservation Registration</p>
+    </div>
+
+    <div class="container">
+
+        <h2>Registration Form</h2>
+        <p>Practice form only. Please use sample information.</p>
+
+        <form action="confirmation.html" method="get">
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" class="form-control" required>
+
+            <br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" class="form-control" required>
+
+            <br>
+
+            <label for="date">Event Date:</label>
+            <input type="date" id="date" name="date" class="form-control">
+
+            <br>
+
+            <label for="occasion">Occasion:</label>
+            <select id="occasion" name="occasion" class="form-control">
+                <option>Wedding</option>
+                <option>Anniversary</option>
+                <option>Memorial</option>
+                <option>Other</option>
+            </select>
+
+            <br>
+
+            <label for="comments">Additional Details:</label>
+            <textarea id="comments" name="comments" class="form-control"></textarea>
+
+            <br>
+
+            <input type="submit" value="Register" class="btn btn-success">
+            <input type="reset" value="Clear" class="btn btn-default">
+
+        </form>
+
+        <br>
+
+        <a href="index.html">Return to Home</a>
+
+    </div>
+
+</body>
+</html>
