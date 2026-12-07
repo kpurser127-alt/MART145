@@ -1,0 +1,18 @@
+body {
+    background-color: #f8f5ee;
+    color: #4e483e;
+}
+
+.jumbotron {
+    background-color: #43533f;
+    color: white;
+}
+
+h1, h2, h3 {
+    font-family: Georgia;
+}
+
+img {
+    margin: 15px auto;
+    max-width: 80%;
+}
